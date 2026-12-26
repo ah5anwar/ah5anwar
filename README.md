@@ -26,7 +26,7 @@
 <table align="center">
 <tr>
 <td align="center" width="280">
-  <img src="https://images.weserv.nl/?url=anwar.com.bd/wp-content/uploads/2026/08/ah5-avatar-1-1.png&w=240&h=240&fit=cover&mask=circle" width="180" alt="Anwar Hossain" /><br/><br/>
+  <img src="https://images.weserv.nl/?url=avatars.githubusercontent.com/u/83022695.png&w=240&h=240&fit=cover&mask=circle" width="180" alt="Anwar Hossain" /><br/><br/>
   <b>Anwar Hossain</b><br/>
   <sub>Digital Specialist • Founder</sub><br/><br/>
   <a href="https://creativesit.com"><img src="https://img.shields.io/badge/Creatives_iT-1e3a8a?style=flat-square&logo=googlechrome&logoColor=white&labelColor=020617" /></a>
